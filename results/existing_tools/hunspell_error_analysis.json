@@ -1,0 +1,31 @@
+{
+ "dic_stems": 53971,
+ "valid": {
+  "lemma_in_dic": {
+   "lemmas": 266,
+   "items": 4604,
+   "rejected": 851,
+   "rejection_rate": 0.18483927019982624
+  },
+  "lemma_not_in_dic": {
+   "lemmas": 61,
+   "items": 981,
+   "rejected": 973,
+   "rejection_rate": 0.9918450560652395
+  }
+ },
+ "invalid": {
+  "lemma_in_dic": {
+   "lemmas": 266,
+   "items": 4327,
+   "rejected": 4249,
+   "rejection_rate": 0.9819736538017102
+  },
+  "lemma_not_in_dic": {
+   "lemmas": 61,
+   "items": 920,
+   "rejected": 919,
+   "rejection_rate": 0.9989130434782608
+  }
+ }
+}

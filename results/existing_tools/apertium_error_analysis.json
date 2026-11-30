@@ -1,0 +1,72 @@
+{
+ "valid": {
+  "items": 5585,
+  "rejected": 834,
+  "no_analysis": 830,
+  "only_err_analyses": 4,
+  "err_tags": {
+   "<err_orth>": 6
+  },
+  "by_lemma_group": {
+   "lemma_in_common_nouns": {
+    "lemmas": 256,
+    "items": 4586,
+    "rejected": 47,
+    "rejection_rate": 0.010248582642825993,
+    "rejected_no_analysis": 43,
+    "rejected_err_only": 4
+   },
+   "lemma_in_any_entry_only": {
+    "lemmas": 9,
+    "items": 117,
+    "rejected": 70,
+    "rejection_rate": 0.5982905982905983,
+    "rejected_no_analysis": 70,
+    "rejected_err_only": 0
+   },
+   "lemma_not_in_lexicon": {
+    "lemmas": 62,
+    "items": 882,
+    "rejected": 717,
+    "rejection_rate": 0.8129251700680272,
+    "rejected_no_analysis": 717,
+    "rejected_err_only": 0
+   }
+  }
+ },
+ "invalid": {
+  "items": 5247,
+  "rejected": 5173,
+  "no_analysis": 4487,
+  "only_err_analyses": 686,
+  "err_tags": {
+   "<err_orth>": 1687
+  },
+  "by_lemma_group": {
+   "lemma_in_common_nouns": {
+    "lemmas": 256,
+    "items": 4319,
+    "rejected": 4248,
+    "rejection_rate": 0.9835610094929382,
+    "rejected_no_analysis": 3593,
+    "rejected_err_only": 655
+   },
+   "lemma_in_any_entry_only": {
+    "lemmas": 9,
+    "items": 108,
+    "rejected": 106,
+    "rejection_rate": 0.9814814814814815,
+    "rejected_no_analysis": 96,
+    "rejected_err_only": 10
+   },
+   "lemma_not_in_lexicon": {
+    "lemmas": 62,
+    "items": 820,
+    "rejected": 819,
+    "rejection_rate": 0.998780487804878,
+    "rejected_no_analysis": 798,
+    "rejected_err_only": 21
+   }
+  }
+ }
+}

@@ -1,0 +1,101 @@
+id,word,label,note
+L001,әбжыланым,valid,
+L002,құжаттардын,invalid,genitive must be -дың
+L003,балмұздағы,valid,
+L004,дәмқосарды,valid,
+L005,кеспеңізде,valid,
+L006,өліг,invalid,voiced final г only before a vowel
+L007,облыслардын,invalid,plural after с is -тар; genitive -дың
+L008,көтеріліси,invalid,possessive vowel must be і
+L009,ақпан,valid,
+L010,құжаттарында,valid,
+L011,облысовы,invalid,Russian ending
+L012,балтаның,valid,
+L013,кеңейткіші,valid,
+L014,балмұздақтарына,valid,
+L015,құжатты,valid,
+L016,кеспенного,invalid,Russian ending
+L017,жәрдемшің,valid,
+L018,дағдарысын,valid,
+L019,дағдарыстарым,valid,
+L020,өсекшің,valid,
+L021,септеуліктын,invalid,genitive must be -тің
+L022,құртпамағымен,invalid,
+L023,сұрақтарым,valid,
+L024,дәмқосартардын,invalid,plural after р is -лар; genitive -дың
+L025,кітапханашыңыз,valid,
+L026,варшавалар,valid,uncertain: plural of a city name
+L027,сорпалар,valid,
+L028,өсекшіңеленет,invalid,
+L029,кітапханашы,valid,
+L030,өзендерінде,valid,
+L031,құртпамының,invalid,1SG possessive + genitive is құртпамның
+L032,өсекшіңізге,valid,
+L033,үзіліс,valid,
+L034,сұрақтарыңыз,valid,
+L035,балтай,invalid,uncertain: not an inflection of балта (possible only as a personal name)
+L036,мөлдірліктің,valid,
+L037,айлықтарынын,invalid,genitive must be -ның
+L038,облыски,invalid,
+L039,спорты,valid,
+L040,мүгедектің,valid,
+L041,асқазана,invalid,dative is асқазанға
+L042,асқабақтарына,valid,
+L043,куәліктіндең,invalid,
+L044,біріншілігің,valid,
+L045,облыска,invalid,dative after back stem is -қа (облысқа)
+L046,өріктіңіздегілерінде,invalid,
+L047,әбжыландарымға,invalid,dative after 1SG possessive is -а (әбжыландарыма)
+L048,ақпандың,invalid,genitive after н is -ның (ақпанның)
+L049,өліктіңимде,invalid,
+L050,өлігменімдер,invalid,suffix order
+L051,кітапханашың,valid,
+L052,ерменине,invalid,vowel must be і (ерменіне)
+L053,қауіптерге,valid,
+L054,құжаттардың,valid,
+L055,ақпандын,invalid,genitive is ақпанның
+L056,жексенбіні,valid,
+L057,мәнсіздікті,valid,
+L058,дәмқосарлар,valid,
+L059,дәмқосардын,invalid,genitive must be -дың
+L060,дәмқосарымды,valid,
+L061,көтеріліс,valid,
+L062,кесірткегымдамасынан,invalid,
+L063,өсекшілер,valid,
+L064,күріштарына,invalid,front stem needs -тер
+L065,кесірткенеңлерге,invalid,
+L066,балтаны,valid,
+L067,мөлдірліктіммен,invalid,
+L068,өріке,invalid,dative is өрікке
+L069,кеңейткіштер,valid,
+L070,әбжыланымдағы,valid,
+L071,кепілгерлерге,valid,
+L072,сорпана,invalid,
+L073,шұғашың,valid,
+L074,жексенбіңиз,invalid,vowel must be і (жексенбіңіз)
+L075,куәлік,valid,
+L076,үзілістерінең,invalid,ablative is -нен
+L077,түсініспеушіліктігі,invalid,
+L078,асқабаға,invalid,dative is асқабаққа
+L079,сырашыңға,invalid,dative after 2SG possessive is -а (сырашыңа)
+L080,сорпашы,valid,uncertain: derived word with -шы
+L081,бөдене,valid,
+L082,жұманды,invalid,
+L083,кеңейткіштарына,invalid,front stem needs -тер
+L084,кеңейткіштар,invalid,front stem needs -тер
+L085,дәмқосардың,valid,
+L086,қауіптарынын,invalid,
+L087,облыс,valid,
+L088,ерменинде,invalid,vowel must be і (ерменінде)
+L089,спортындағы,valid,
+L090,кесірткелер,valid,
+L091,етігіңізде,valid,
+L092,біріншілігін,valid,
+L093,жәрдемшілары,invalid,front stem needs -лер
+L094,сәуірдерінде,invalid,plural after р is -лер
+L095,түсініспеушілігің,valid,
+L096,спорттым,invalid,1SG possessive is спортым
+L097,жәрдемшіңіздегі,valid,
+L098,кеспеқ,invalid,
+L099,жексенбімді,valid,
+L100,құжаттен,invalid,ablative after back stem is -тан

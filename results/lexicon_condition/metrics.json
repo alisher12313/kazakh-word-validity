@@ -1,0 +1,443 @@
+{
+ "seed": 42,
+ "source": {
+  "apertium": "apertium-kaz 0.1.0+g2602~95c6dd0d (nightly .deb)",
+  "url": "https://apertium.projectjj.com/apt/nightly/pool/main/a/apertium-kaz/apertium-kaz_0.1.0+g2602~95c6dd0d-1~sid1_all.deb",
+  "lexc_sha256": "ea8a0eabdbd3ba98774efec755cc39f7f9dcb72da5464d93b900700a45548771",
+  "github": "https://github.com/apertium/apertium-kaz (main = 95c6dd0d, identical lexc)"
+ },
+ "lexicon": {
+  "common_noun_entries": 15256,
+  "common_noun_lemmas": 15009,
+  "noun_classes": [
+   "N-COMPOUND-PX",
+   "N-COMPOUND-PX-COMMON",
+   "N-COMPOUND-PX-PL",
+   "N-INFL-NKI",
+   "N1",
+   "N1-ABBR",
+   "N1-ADR",
+   "N1-NAT",
+   "N1-PL",
+   "N1-VN",
+   "N1-Ә",
+   "N3",
+   "N5",
+   "N6"
+  ],
+  "usable_common_noun_lemmas": 13755,
+  "nstar_lemmas_including_numerals": 15077,
+  "nstar_usable_including_numerals": 13780
+ },
+ "coverage": {
+  "all_lemmas_common_noun": {
+   "n": 1312,
+   "of": 1631,
+   "share": 0.8044144696505211
+  },
+  "all_lemmas_any_entry": {
+   "n": 1350,
+   "of": 1631,
+   "share": 0.8277130594727161
+  },
+  "test_lemmas_common_noun": {
+   "n": 256,
+   "of": 327,
+   "share": 0.7828746177370031
+  },
+  "test_lemmas_any_entry": {
+   "n": 265,
+   "of": 327,
+   "share": 0.8103975535168195
+  },
+  "test_lemmas_nstar_incl_numerals": {
+   "n": 257,
+   "of": 327,
+   "share": 0.7859327217125383
+  },
+  "test_items_covered": {
+   "n": 8905,
+   "of": 10832,
+   "share": 0.8221011816838996
+  },
+  "test_valid_covered": {
+   "n": 4586,
+   "of": 5585,
+   "share": 0.8211280214861235
+  },
+  "test_invalid_covered": {
+   "n": 4319,
+   "of": 5247,
+   "share": 0.8231370306842005
+  }
+ },
+ "apertium_lexicon_dfa": {
+  "lexicon_stems": 13755,
+  "forms": 1265247,
+  "trie_states": 3966920,
+  "build_seconds": 16.62770414352417,
+  "minimal_dfa_states": 27913,
+  "minimize_seconds": 2.1425583362579346
+ },
+ "evaluation": {
+  "FSA + Apertium lexicon (covered lemmas)": {
+   "n_items": 8905,
+   "n_lemmas": 256,
+   "n_valid": 4586,
+   "n_invalid": 4319,
+   "confusion": {
+    "TP": 4307,
+    "FP": 11,
+    "FN": 12,
+    "TN": 4575
+   },
+   "results": {
+    "precision": 0.9974525243168133,
+    "recall": 0.997221579069229,
+    "f1": 0.9973370383234921,
+    "accuracy": 0.9974171813587872,
+    "false_block_rate": 0.002398604448320977
+   },
+   "ci95": {
+    "precision": [
+     0.9945419056380125,
+     0.9993110060599983
+    ],
+    "recall": [
+     0.9937439898806363,
+     0.9997684433036518
+    ],
+    "f1": [
+     0.9952005784163089,
+     0.9990949805249071
+    ],
+    "accuracy": [
+     0.9953466852993801,
+     0.9991209336460688
+    ],
+    "false_block_rate": [
+     0.0006482246754097883,
+     0.0051250059682964085
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9922680412371134,
+    "allomorph": 1.0,
+    "order": 1.0,
+    "alternation": 1.0
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.0,
+     "n_valid": 256,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.004191114836546521,
+     "n_valid": 2386,
+     "recall": 0.9953703703703703,
+     "n_invalid": 2376
+    },
+    "2": {
+     "false_block_rate": 0.00051440329218107,
+     "n_valid": 1944,
+     "recall": 0.9994853319608852,
+     "n_invalid": 1943
+    }
+   }
+  },
+  "FSA, no lexicon (uncovered lemmas)": {
+   "n_items": 1927,
+   "n_lemmas": 71,
+   "n_valid": 999,
+   "n_invalid": 928,
+   "confusion": {
+    "TP": 482,
+    "FP": 173,
+    "FN": 446,
+    "TN": 826
+   },
+   "results": {
+    "precision": 0.7358778625954199,
+    "recall": 0.5193965517241379,
+    "f1": 0.6089703095388502,
+    "accuracy": 0.6787752983912818,
+    "false_block_rate": 0.17317317317317318
+   },
+   "ci95": {
+    "precision": [
+     0.6584752838286407,
+     0.8435051908604587
+    ],
+    "recall": [
+     0.4555757253022959,
+     0.5909155255842685
+    ],
+    "f1": [
+     0.5795006986258963,
+     0.6352869340173073
+    ],
+    "accuracy": [
+     0.6503973698760377,
+     0.7070555822155
+    ],
+    "false_block_rate": [
+     0.07961777945229928,
+     0.28138221980807526
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9915492957746479,
+    "allomorph": 0.2271604938271605,
+    "order": 0.26785714285714285,
+    "alternation": 0.14285714285714285
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.18309859154929578,
+     "n_valid": 71,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.17689530685920576,
+     "n_valid": 554,
+     "recall": 0.5469314079422383,
+     "n_invalid": 554
+    },
+    "2": {
+     "false_block_rate": 0.1657754010695187,
+     "n_valid": 374,
+     "recall": 0.4786096256684492,
+     "n_invalid": 374
+    }
+   }
+  },
+  "Combined: Apertium lexicon, fallback for uncovered (all test lemmas)": {
+   "n_items": 10832,
+   "n_lemmas": 327,
+   "n_valid": 5585,
+   "n_invalid": 5247,
+   "confusion": {
+    "TP": 4789,
+    "FP": 184,
+    "FN": 458,
+    "TN": 5401
+   },
+   "results": {
+    "precision": 0.9630002010858637,
+    "recall": 0.9127120259195731,
+    "f1": 0.9371819960861058,
+    "accuracy": 0.9407311669128509,
+    "false_block_rate": 0.03294538943598926
+   },
+   "ci95": {
+    "precision": [
+     0.9401988920689983,
+     0.9816877475028074
+    ],
+    "recall": [
+     0.8890181649429859,
+     0.9355724842585059
+    ],
+    "f1": [
+     0.9217817958309957,
+     0.9517679900341549
+    ],
+    "accuracy": [
+     0.9260623140157651,
+     0.9544488914068758
+    ],
+    "false_block_rate": [
+     0.01598458729874647,
+     0.05443697534944664
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9921342422653382,
+    "allomorph": 0.858754512635379,
+    "order": 0.8884353741496599,
+    "alternation": 0.8766066838046273
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.039755351681957186,
+     "n_valid": 327,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.036734693877551024,
+     "n_valid": 2940,
+     "recall": 0.910580204778157,
+     "n_invalid": 2930
+    },
+    "2": {
+     "false_block_rate": 0.027178602243313203,
+     "n_valid": 2318,
+     "recall": 0.9154078549848943,
+     "n_invalid": 2317
+    }
+   }
+  }
+ },
+ "reference_same_subsets": {
+  "FSA + UniMorph lexicon on covered lemmas": {
+   "n_items": 8905,
+   "n_lemmas": 256,
+   "n_valid": 4586,
+   "n_invalid": 4319,
+   "confusion": {
+    "TP": 4308,
+    "FP": 11,
+    "FN": 11,
+    "TN": 4575
+   },
+   "results": {
+    "precision": 0.9974531141467933,
+    "recall": 0.9974531141467933,
+    "f1": 0.9974531141467933,
+    "accuracy": 0.9975294778214486,
+    "false_block_rate": 0.002398604448320977
+   },
+   "ci95": {
+    "precision": [
+     0.994543200582643,
+     0.99931101000266
+    ],
+    "recall": [
+     0.9939751607326166,
+     1.0
+    ],
+    "f1": [
+     0.9952971112730502,
+     0.9991969062516749
+    ],
+    "accuracy": [
+     0.9954479317011484,
+     0.9992199942394127
+    ],
+    "false_block_rate": [
+     0.0006482246754097883,
+     0.0051250059682964085
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9929123711340206,
+    "allomorph": 1.0,
+    "order": 1.0,
+    "alternation": 1.0
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.0,
+     "n_valid": 256,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.004191114836546521,
+     "n_valid": 2386,
+     "recall": 0.9957912457912458,
+     "n_invalid": 2376
+    },
+    "2": {
+     "false_block_rate": 0.00051440329218107,
+     "n_valid": 1944,
+     "recall": 0.9994853319608852,
+     "n_invalid": 1943
+    }
+   }
+  },
+  "FSA + UniMorph lexicon on uncovered lemmas": {
+   "n_items": 1927,
+   "n_lemmas": 71,
+   "n_valid": 999,
+   "n_invalid": 928,
+   "confusion": {
+    "TP": 925,
+    "FP": 0,
+    "FN": 3,
+    "TN": 999
+   },
+   "results": {
+    "precision": 1.0,
+    "recall": 0.9967672413793104,
+    "f1": 0.9983810037776578,
+    "accuracy": 0.9984431759211209,
+    "false_block_rate": 0.0
+   },
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.9896295321137212,
+     1.0
+    ],
+    "f1": [
+     0.9947877392333392,
+     1.0
+    ],
+    "accuracy": [
+     0.9950185367026714,
+     1.0
+    ],
+    "false_block_rate": [
+     0.0,
+     0.0
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9915492957746479,
+    "allomorph": 1.0,
+    "order": 1.0,
+    "alternation": 1.0
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.0,
+     "n_valid": 71,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.0,
+     "n_valid": 554,
+     "recall": 0.9945848375451264,
+     "n_invalid": 554
+    },
+    "2": {
+     "false_block_rate": 0.0,
+     "n_valid": 374,
+     "recall": 1.0,
+     "n_invalid": 374
+    }
+   }
+  }
+ },
+ "probe_words": {
+  "достиңмен": {
+   "gold": "invalid",
+   "fsa_apertium_lexicon": "invalid"
+  },
+  "достамдымен": {
+   "gold": "invalid",
+   "fsa_apertium_lexicon": "invalid"
+  },
+  "досыңмен": {
+   "gold": "valid",
+   "fsa_apertium_lexicon": "valid"
+  },
+  "достарыммен": {
+   "gold": "valid",
+   "fsa_apertium_lexicon": "valid"
+  }
+ },
+ "versions": {
+  "python": "3.13.6"
+ },
+ "runtime_seconds": 37.684199810028076
+}

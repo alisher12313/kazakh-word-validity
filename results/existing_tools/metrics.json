@@ -1,0 +1,204 @@
+{
+ "seed": 42,
+ "test_set": {
+  "items": 10832,
+  "lemmas": 327,
+  "valid": 5585,
+  "invalid": 5247,
+  "matches_reference_items": true
+ },
+ "tools": {
+  "Apertium analyser": {
+   "version": "apertium-kaz 0.1.0+g2602~95c6dd0d (nightly .deb)",
+   "url": "https://apertium.projectjj.com/apt/nightly/pool/main/a/apertium-kaz/apertium-kaz_0.1.0+g2602~95c6dd0d-1~sid1_all.deb",
+   "deb_sha256": "9dc2d0e7b315237692a7103f15c731b397717c05032cbe48029c6f97d9f752ae",
+   "analyser_sha256": "902af879f5884111817e0bf96abf3ef911b1e7cb0522cb3031636334477c3a18",
+   "rule": "valid iff at least one analysis without an <err...> tag",
+   "items_with_only_err_analyses": 690,
+   "lookup_seconds": 1.0695183277130127
+  },
+  "Hunspell (kk_KZ)": {
+   "version": "hunspell-kk 1.1.2-2 (Debian), dictionary kk_KZ",
+   "url": "https://deb.debian.org/debian/pool/main/h/hunspell-kk/hunspell-kk_1.1.2-2_all.deb",
+   "deb_sha256": "35e70d03f47eb13bf3d5ca7c9996f0d4bbc8e8dcbf0df72710bcb1259c0227d8",
+   "aff_sha256": "254293c1c6ae893b87ec5c1fea3b72f696fe7821a3d87740ebad86b780d6e33a",
+   "dic_sha256": "80090f69c0d098425020ab378084d05ec7a4a90155750faf73742cdde7088012",
+   "rule": "valid iff Hunspell (spylls) accepts the word",
+   "lookup_seconds": 0.4355132579803467
+  }
+ },
+ "evaluation": {
+  "Apertium analyser": {
+   "n_items": 10832,
+   "n_lemmas": 327,
+   "n_valid": 5585,
+   "n_invalid": 5247,
+   "confusion": {
+    "TP": 5173,
+    "FP": 834,
+    "FN": 74,
+    "TN": 4751
+   },
+   "results": {
+    "precision": 0.8611619776926919,
+    "recall": 0.9858967028778349,
+    "f1": 0.9193175759729875,
+    "accuracy": 0.9161742983751846,
+    "false_block_rate": 0.14932855863921218
+   },
+   "ci95": {
+    "precision": [
+     0.8322253385447026,
+     0.8907068320185946
+    ],
+    "recall": [
+     0.9815671279396837,
+     0.9898668483438091
+    ],
+    "f1": [
+     0.9029342584032334,
+     0.9358105520231289
+    ],
+    "accuracy": [
+     0.8969519233874897,
+     0.9345191102850857
+    ],
+    "false_block_rate": [
+     0.11358389953455919,
+     0.1867751097461697
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9963293130571579,
+    "allomorph": 0.9824007220216606,
+    "order": 0.9619047619047619,
+    "alternation": 1.0
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.1437308868501529,
+     "n_valid": 327,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.16224489795918368,
+     "n_valid": 2940,
+     "recall": 0.990443686006826,
+     "n_invalid": 2930
+    },
+    "2": {
+     "false_block_rate": 0.13373597929249353,
+     "n_valid": 2318,
+     "recall": 0.9801467414760466,
+     "n_invalid": 2317
+    }
+   }
+  },
+  "Hunspell (kk_KZ)": {
+   "n_items": 10832,
+   "n_lemmas": 327,
+   "n_valid": 5585,
+   "n_invalid": 5247,
+   "confusion": {
+    "TP": 5168,
+    "FP": 1824,
+    "FN": 79,
+    "TN": 3761
+   },
+   "results": {
+    "precision": 0.7391304347826086,
+    "recall": 0.9849437773966075,
+    "f1": 0.8445134406405751,
+    "accuracy": 0.8243168389955687,
+    "false_block_rate": 0.3265890778871979
+   },
+   "ci95": {
+    "precision": [
+     0.7137767090753037,
+     0.7665785070401833
+    ],
+    "recall": [
+     0.9805446158805844,
+     0.9887727078212564
+    ],
+    "f1": [
+     0.8278035345785146,
+     0.8621008898036385
+    ],
+    "accuracy": [
+     0.8016281153623436,
+     0.8474231784672156
+    ],
+    "false_block_rate": [
+     0.2814845770423575,
+     0.3717122995835866
+    ]
+   },
+   "recall_by_error_type": {
+    "harmony": 0.9905610907184059,
+    "allomorph": 0.9873646209386282,
+    "order": 0.9891156462585035,
+    "alternation": 0.9357326478149101
+   },
+   "by_chain_length": {
+    "0": {
+     "false_block_rate": 0.1834862385321101,
+     "n_valid": 327,
+     "recall": null,
+     "n_invalid": 0
+    },
+    "1": {
+     "false_block_rate": 0.35306122448979593,
+     "n_valid": 2940,
+     "recall": 0.9808873720136518,
+     "n_invalid": 2930
+    },
+    "2": {
+     "false_block_rate": 0.31320103537532357,
+     "n_valid": 2318,
+     "recall": 0.9900733707380233,
+     "n_invalid": 2317
+    }
+   }
+  }
+ },
+ "probe_words": {
+  "достиңмен": {
+   "gold": "invalid",
+   "apertium": "invalid",
+   "apertium_analyses": [],
+   "hunspell": "invalid"
+  },
+  "достамдымен": {
+   "gold": "invalid",
+   "apertium": "invalid",
+   "apertium_analyses": [],
+   "hunspell": "invalid"
+  },
+  "досыңмен": {
+   "gold": "valid",
+   "apertium": "valid",
+   "apertium_analyses": [
+    "дос<n><px2sg><ins>"
+   ],
+   "hunspell": "invalid"
+  },
+  "достарыммен": {
+   "gold": "valid",
+   "apertium": "valid",
+   "apertium_analyses": [
+    "дос<n><pl><px1sg><ins>"
+   ],
+   "hunspell": "invalid"
+  }
+ },
+ "versions": {
+  "python": "3.13.6",
+  "pyhfst": "1.4.1",
+  "spylls": "0.1.7",
+  "numpy": "2.5.5"
+ },
+ "unimorph_sha256": "6ba352297a03423fdd21b3a1875d230c0f3c4153d5e33d1e5dcd37980efc0579",
+ "runtime_seconds": 12.233545780181885
+}

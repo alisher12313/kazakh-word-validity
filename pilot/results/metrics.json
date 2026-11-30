@@ -1,0 +1,395 @@
+{
+  "seed": 42,
+  "data": {
+    "preprocessing": {
+      "raw_rows": 28347,
+      "raw_lemmas": 1642,
+      "drop_multiword": 19,
+      "drop_non_kazakh_letter": 11,
+      "drop_pronoun": 94,
+      "kept_rows": 28223,
+      "kept_lemmas": 1631
+    },
+    "coverage": {
+      "train_rows": 22631,
+      "train_tag_exact": 22584,
+      "train_string": 22594,
+      "test_rows": 5592,
+      "test_tag_exact": 5574,
+      "test_string": 5581
+    },
+    "train": {
+      "lemmas": 1304,
+      "valid": 22625,
+      "invalid": 21280,
+      "total": 43905,
+      "invalid_by_type": {
+        "harmony": 7716,
+        "allomorph": 9072,
+        "order": 3031,
+        "alternation": 1461
+      }
+    },
+    "test": {
+      "lemmas": 327,
+      "valid": 5585,
+      "invalid": 5247,
+      "total": 10832,
+      "invalid_by_type": {
+        "harmony": 1907,
+        "allomorph": 2216,
+        "order": 735,
+        "alternation": 389
+      }
+    }
+  },
+  "lexicon_dfa": {
+    "lexicon_stems": 1631,
+    "forms": 138211,
+    "trie_states": 434323,
+    "minimal_dfa_states": 4272,
+    "build_seconds": 1.7544066905975342
+  },
+  "char_lr": {
+    "C": 10.0,
+    "cv_f1": {
+      "0.3": 0.9219099339387975,
+      "1.0": 0.9501126469977915,
+      "3.0": 0.9610670369320375,
+      "10.0": 0.9639615354723203
+    }
+  },
+  "char_lm": {
+    "order": 5,
+    "threshold_bits": -3.755972010905852
+  },
+  "results": {
+    "FSA + lexicon": {
+      "precision": 0.9979023646071701,
+      "recall": 0.9973318086525633,
+      "f1": 0.9976170050519493,
+      "accuracy": 0.997692023633678,
+      "false_block_rate": 0.0019695613249776185
+    },
+    "FSA, no lexicon": {
+      "precision": 0.8120871862615587,
+      "recall": 0.4686487516676196,
+      "f1": 0.5943202416918428,
+      "accuracy": 0.6900849335302807,
+      "false_block_rate": 0.10188003581020591
+    },
+    "Char-LR": {
+      "precision": 0.9654719459560893,
+      "recall": 0.9805603201829617,
+      "f1": 0.9729576399394856,
+      "accuracy": 0.9735967503692762,
+      "false_block_rate": 0.03294538943598926
+    },
+    "Char-LM": {
+      "precision": 0.6483797230065886,
+      "recall": 0.9190013340956737,
+      "f1": 0.760327972248502,
+      "accuracy": 0.7193500738552437,
+      "false_block_rate": 0.468218442256043
+    }
+  },
+  "ci95": {
+    "FSA + lexicon": {
+      "precision": [
+        0.9954806928204185,
+        0.9994531922432446
+      ],
+      "recall": [
+        0.9940861935862688,
+        0.9996152403291206
+      ],
+      "f1": [
+        0.9956328968183704,
+        0.9991757494313313
+      ],
+      "accuracy": [
+        0.9957783137920749,
+        0.9992001317786645
+      ],
+      "false_block_rate": [
+        0.000515088017572369,
+        0.004239311532256029
+      ]
+    },
+    "FSA, no lexicon": {
+      "precision": [
+        0.7689013737464729,
+        0.8580558527168847
+      ],
+      "recall": [
+        0.443563306099858,
+        0.49653102834586477
+      ],
+      "f1": [
+        0.579920068976775,
+        0.608247771914456
+      ],
+      "accuracy": [
+        0.6797755582301649,
+        0.7006679391182097
+      ],
+      "false_block_rate": [
+        0.07005030908420846,
+        0.13858745551801227
+      ]
+    },
+    "Char-LR": {
+      "precision": [
+        0.9515533354507159,
+        0.9772906454284047
+      ],
+      "recall": [
+        0.9719903774696359,
+        0.9884979608855984
+      ],
+      "f1": [
+        0.9643600314610371,
+        0.9803427195069411
+      ],
+      "accuracy": [
+        0.9652342403555049,
+        0.9808669246327238
+      ],
+      "false_block_rate": [
+        0.021458387796163998,
+        0.046755529271126715
+      ]
+    },
+    "Char-LM": {
+      "precision": [
+        0.6294539213769267,
+        0.6674215685375754
+      ],
+      "recall": [
+        0.8960887122380942,
+        0.9387968476938116
+      ],
+      "f1": [
+        0.747140144414828,
+        0.7735516038189728
+      ],
+      "accuracy": [
+        0.6990879627282853,
+        0.7382107054782795
+      ],
+      "false_block_rate": [
+        0.42592296850601286,
+        0.5138527094582631
+      ]
+    }
+  },
+  "confusion": {
+    "FSA + lexicon": {
+      "TP": 5233,
+      "FP": 11,
+      "FN": 14,
+      "TN": 5574
+    },
+    "FSA, no lexicon": {
+      "TP": 2459,
+      "FP": 569,
+      "FN": 2788,
+      "TN": 5016
+    },
+    "Char-LR": {
+      "TP": 5145,
+      "FP": 184,
+      "FN": 102,
+      "TN": 5401
+    },
+    "Char-LM": {
+      "TP": 4822,
+      "FP": 2615,
+      "FN": 425,
+      "TN": 2970
+    }
+  },
+  "recall_by_error_type": {
+    "FSA + lexicon": {
+      "harmony": 0.9926586261143157,
+      "allomorph": 1.0,
+      "order": 1.0,
+      "alternation": 1.0
+    },
+    "FSA, no lexicon": {
+      "harmony": 0.995280545359203,
+      "allomorph": 0.17870036101083034,
+      "order": 0.17414965986394557,
+      "alternation": 0.09511568123393316
+    },
+    "Char-LR": {
+      "harmony": 0.957000524383849,
+      "allomorph": 0.9914259927797834,
+      "order": 0.998639455782313,
+      "alternation": 1.0
+    },
+    "Char-LM": {
+      "harmony": 0.8972207656004195,
+      "allomorph": 0.9291516245487365,
+      "order": 0.9224489795918367,
+      "alternation": 0.961439588688946
+    }
+  },
+  "by_chain_length": {
+    "FSA + lexicon": {
+      "0": {
+        "false_block_rate": 0.0,
+        "n_valid": 327,
+        "recall": null,
+        "n_invalid": 0
+      },
+      "1": {
+        "false_block_rate": 0.003401360544217687,
+        "n_valid": 2940,
+        "recall": 0.9955631399317406,
+        "n_invalid": 2930
+      },
+      "2": {
+        "false_block_rate": 0.0004314063848144953,
+        "n_valid": 2318,
+        "recall": 0.9995684074233924,
+        "n_invalid": 2317
+      }
+    },
+    "FSA, no lexicon": {
+      "0": {
+        "false_block_rate": 0.11009174311926606,
+        "n_valid": 327,
+        "recall": null,
+        "n_invalid": 0
+      },
+      "1": {
+        "false_block_rate": 0.10510204081632653,
+        "n_valid": 2940,
+        "recall": 0.5112627986348123,
+        "n_invalid": 2930
+      },
+      "2": {
+        "false_block_rate": 0.09663503019844694,
+        "n_valid": 2318,
+        "recall": 0.41476046611998274,
+        "n_invalid": 2317
+      }
+    },
+    "Char-LR": {
+      "0": {
+        "false_block_rate": 0.04892966360856269,
+        "n_valid": 327,
+        "recall": null,
+        "n_invalid": 0
+      },
+      "1": {
+        "false_block_rate": 0.05,
+        "n_valid": 2940,
+        "recall": 0.9696245733788396,
+        "n_invalid": 2930
+      },
+      "2": {
+        "false_block_rate": 0.0090595340811044,
+        "n_valid": 2318,
+        "recall": 0.9943892965041001,
+        "n_invalid": 2317
+      }
+    },
+    "Char-LM": {
+      "0": {
+        "false_block_rate": 0.7828746177370031,
+        "n_valid": 327,
+        "recall": null,
+        "n_invalid": 0
+      },
+      "1": {
+        "false_block_rate": 0.5846938775510204,
+        "n_valid": 2940,
+        "recall": 0.941296928327645,
+        "n_invalid": 2930
+      },
+      "2": {
+        "false_block_rate": 0.27610008628127697,
+        "n_valid": 2318,
+        "recall": 0.8908070781182563,
+        "n_invalid": 2317
+      }
+    }
+  },
+  "minimal_pairs": {
+    "pairs": 5247,
+    "char_lm_correct": 5213,
+    "char_lr_correct": 5213,
+    "char_lm": 0.9935201067276539,
+    "char_lr": 0.9935201067276539
+  },
+  "pilot_llm_forms": {
+    "достиңмен": {
+      "gold": "invalid",
+      "fsa_lexicon": "invalid",
+      "fsa_no_lexicon": "valid",
+      "char_lr": "valid",
+      "char_lm": "invalid"
+    },
+    "достамдымен": {
+      "gold": "invalid",
+      "fsa_lexicon": "invalid",
+      "fsa_no_lexicon": "valid",
+      "char_lr": "valid",
+      "char_lm": "invalid"
+    },
+    "досыңмен": {
+      "gold": "valid",
+      "fsa_lexicon": "valid",
+      "fsa_no_lexicon": "valid",
+      "char_lr": "valid",
+      "char_lm": "valid"
+    },
+    "достарыммен": {
+      "gold": "valid",
+      "fsa_lexicon": "valid",
+      "fsa_no_lexicon": "valid",
+      "char_lr": "valid",
+      "char_lm": "valid"
+    }
+  },
+  "fsa_false_blocks_test": 11,
+  "tokenizers": [
+    {
+      "tokenizer": "qwen2",
+      "vocab_size": 151936,
+      "words": 26519,
+      "tokens_per_word": 6.922244428522946,
+      "morphemes_per_word": 2.4430031298314416,
+      "morph_aligned_words": 0.7137146951242506,
+      "inner_boundaries_not_at_morph_boundary": 0.7971578961289725,
+      "inner_boundaries_inside_a_letter": 0.00011902715141576184,
+      "words_with_split_letter": 0.0006787586258908707,
+      "continuation_tokens": 46645,
+      "partial_utf8_continuation_tokens": 1249,
+      "viable_after_stem_mean": 14.666666666666666,
+      "viable_after_stem_median": 14.0,
+      "viable_after_stem_max": 39,
+      "viable_after_stem_share": 0.0003144317004323436
+    },
+    {
+      "tokenizer": "llama-bpe",
+      "vocab_size": 128256,
+      "words": 26519,
+      "tokens_per_word": 7.352501979712659,
+      "morphemes_per_word": 2.4430031298314416,
+      "morph_aligned_words": 0.5833553301406539,
+      "inner_boundaries_not_at_morph_boundary": 0.8417607034188649,
+      "inner_boundaries_inside_a_letter": 0.1810357219866312,
+      "words_with_split_letter": 0.7477657528564425,
+      "continuation_tokens": 15972,
+      "partial_utf8_continuation_tokens": 895,
+      "viable_after_stem_mean": 15.045871559633028,
+      "viable_after_stem_median": 14.0,
+      "viable_after_stem_max": 49,
+      "viable_after_stem_share": 0.0009420154996013666
+    }
+  ],
+  "runtime_seconds": 59.63450360298157
+}

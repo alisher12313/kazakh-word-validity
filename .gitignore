@@ -1,0 +1,17 @@
+# Downloaded third-party data and binaries (fetched by the scripts; not redistributed here)
+data/
+*.deb
+*.hfst
+*.gguf
+kaz.noun.tsv
+pilot/results/*.csv
+pilot/results/*.png
+# Per-item outputs contain UniMorph word forms (CC BY-SA 3.0); regenerate them with the scripts
+results/**/per_item/
+# Generated figure and local runs
+figures/
+runs/
+# Python
+__pycache__/
+*.pyc
+.venv/

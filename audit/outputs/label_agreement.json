@@ -1,0 +1,46 @@
+{
+ "labels": "audit_labels.csv",
+ "all_words": {
+  "all": {
+   "n": 100,
+   "TP": 46,
+   "FP": 4,
+   "FN": 0,
+   "TN": 50,
+   "precision": 0.92,
+   "recall": 1.0,
+   "f1": 0.9583333333333334,
+   "accuracy": 0.96,
+   "labelled_invalid": 46,
+   "labelled_valid": 54
+  },
+  "by_model": {
+   "qwen2.5:1.5b": {
+    "n": 50,
+    "TP": 24,
+    "FP": 1,
+    "FN": 0,
+    "TN": 25,
+    "precision": 0.96,
+    "recall": 1.0,
+    "f1": 0.9795918367346939,
+    "accuracy": 0.98,
+    "labelled_invalid": 24,
+    "labelled_valid": 26
+   },
+   "qwen2.5:7b": {
+    "n": 50,
+    "TP": 22,
+    "FP": 3,
+    "FN": 0,
+    "TN": 25,
+    "precision": 0.88,
+    "recall": 1.0,
+    "f1": 0.9361702127659575,
+    "accuracy": 0.94,
+    "labelled_invalid": 22,
+    "labelled_valid": 28
+   }
+  }
+ }
+}
